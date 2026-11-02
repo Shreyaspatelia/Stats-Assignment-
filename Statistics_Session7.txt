@@ -1,0 +1,118 @@
+Task 1. Given the following data from an e-commerce app: out of 500 users, 120 bought phone accessories, 80 bought a phone, and 50 bought 
+both, calculate the probability that a user bought a phone given they already bought accessories (P(Phone|Accessories)).
+
+Total users = 500
+Users who bought phone accessories = 120
+Users who bought a phone = 80
+Users who bought both phone and accessories = 50
+
+Formula:
+P(A|B) = P(A intersection B) / P(B)
+P(A|B) = 50 / 120
+P(A|B) = 0.4167 x 100
+P(A|B) = 41.67
+
+The probability that a user bought a phone given that they already bought phone accessories is approximately 41.67%.
+
+
+Task 2. Imagine you are analyzing Flipkart's user data: 30% of users buy headphones, and among those, 40% later buy a smartphone. Calculate 
+the conditional probability that a randomly selected user buys a smartphone, given they have already bought headphones.<br><br><em><strong>
+Hint:</strong> Use the formula for conditional probability: P(A|B) = P(A and B) / P(B).</em>
+
+30% of users buy headphones
+Among those headphone buyers 40% later buy a smartphone
+
+The question already tells us that among headphone buyers 40% buy a smartphone. The conditional probability that a randomly selected user 
+buys a smartphone given that they have already bought headphones is 40%
+
+Calculation:
+P(A|B) = P(A intersection B) / P(B)    
+P(A intersection B) = 0.30 x 0.40 = 0.12
+P(A|B) = 0.12 / 0.30
+P(A|B) = 0.4 x 100
+P(A|B) = 40
+
+
+Task 3. Write a Python function bayes_churn_probability(prior_churn, prob_email_given_churn, prob_email) that uses Bayes’ Theorem to 
+compute the probability a user will churn given they received a 'we miss you' email. Test your function with prior_churn=0.15, prob_email_given_churn=0.6, 
+prob_email=0.25.
+
+
+def bayes_churn_probability(prior_churn, prob_email_given_churn, prob_email):
+    probability = (prior_churn * prob_email_given_churn) / prob_email
+    return probability
+
+result = bayes_churn_probability(0.15, 0.6, 0.25)
+
+print("Probability of churn:", result)
+print("Probability of churn (%):", result * 100)
+
+Output: Probability of churn: 0.36
+             Probability of churn (%): 36.0
+
+
+Task 4. A digital wallet app detects fraud based on spending patterns. If 2% of all transactions are fraudulent, and the app’s alert system correctly 
+flags 90% of fraudulent transactions but also falsely flags 5% of normal transactions, use Bayes’ Theorem to calculate the probability that a 
+transaction is actually fraudulent when flagged by the alert system.<br><br><em><strong>Hint:</strong> Define events: F = fraud, A = alert. 
+Use Bayes’ formula: P(F|A) = [P(A|F) * P(F)] / P(A).</em>
+
+P(F)  = 0.02 (2%)
+P(A|F) = 0.90 (90%)
+P(A|F') = 0.05 (5%)
+
+calculating the probability of a normal transaction:
+P(F') = 1 - 0.02 = 0.98
+
+calculating the total probability of receiving an alert:
+P(A) = P(A|F)P(F) + P(A|F')P(F')
+P(A) = 0.90 x 0.02 + 0.05 x 0.98
+P(A) = 0.018 + 0.049
+P(A) = 0.067
+
+Calculating the final probability:
+P(F|A) = P(A|F) x P(F) / P(A)
+P(F|A) = 0.90 x 0.02 / 0.067
+P(F|A) = 0.018 / 0.067
+P(F|A) = 0.2686 x 100
+P(F|A) = 26.86
+
+the alert system correctly detects 90% of fraudulent transactions, only approximately 26.87% of flagged transactions are actually fraudulent, 
+because fraudulent transactions are rare and some normal transactions are falsely flagged.
+
+
+Task 5. Use ChatGPT or another AI tool to generate a real-world scenario where conditional probability is used in a food delivery app (like Zomato 
+or Swiggy), and explain how Bayes’ Theorem could help improve their recommendation system. Paste the AI’s output and add one sentence of your 
+own analysis.
+
+AI-generated real-world scenario
+Scenario: Food recommendations in Zomato
+
+Imagine a user frequently orders pizza and burgers from Zomato. The app observes that whenever the user orders food on weekends, they often 
+choose Italian cuisine.
+
+Zomato can use conditional probability to estimate the likelihood that the user will order Italian food given that it is a weekend.
+
+For example:
+- Event A: User orders Italian food.
+- Event B: User orders food on a weekend.
+- The app analyses the user's previous orders to calculate the probability of ordering Italian food under this condition.
+
+How Bayes' Theorem improves the recommendation system
+Bayes' Theorem helps Zomato update its predictions using new information about customer behaviour.
+
+For example, if a user starts ordering South Indian food more frequently, the app can update its understanding of the user's preferences and 
+recommend South Indian restaurants instead of repeatedly suggesting pizza or burgers.
+
+It can consider factors such as:
+- Previous orders.
+- Food preferences.
+- Time and day of ordering.
+- Restaurant ratings.
+- Recent changes in customer behaviour.
+This helps the app provide more personalized recommendations, improve customer satisfaction, and increase the chances of successful orders.
+
+My analysis: 
+I think Bayes' Theorem can help food delivery apps understand changing customer preferences and recommend food that customers are more 
+likely to order.
+
+
