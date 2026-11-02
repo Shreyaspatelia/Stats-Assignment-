@@ -1,0 +1,98 @@
+Task 1. List all possible outcomes (sample space) for rolling a standard six-sided die and flipping a coin at the same time. Write your answer as a 
+list of ordered pairs.
+
+Rolling a six-sided die: Possible outcomes are 1, 2, 3, 4, 5, 6.
+Flipping a coin: Possible outcomes are Heads (H) and Tails (T).
+
+if the die shows 1 and the coin shows Heads = (1, H)
+If the die shows 1 and the coin shows Tails = (1, T)
+
+Sample:
+(1,H), (1,T),
+(2,H), (2,T),
+(3,H), (3,T),
+(4,H), (4,T),
+(5,H), (5,T),
+(6,H), (6,T)
+
+Calculating the total number of outcomes:
+
+n(s) = 6 x 2
+n(s) = 12
+
+There are 12 possible outcomes in total.
+
+
+Task 2. Suppose you have a deck of 10 cards numbered 1 to 10. Calculate the classical probability of drawing a card with an even number. Show 
+your calculation steps.
+
+All cards are:
+S = {1,2,3,4,5,6,7,8,9,10}
+Total number of possible outcomes = 10
+
+Even-numbered cards are:
+A = {2,4,6,8,10}
+Number of favourable outcomes = 5
+
+P(A) = Favourable outcomes / Total outcomes
+P(A) = 5 / 10
+P(A) = 1/2 
+P(A) = 1/2 x 100 
+P(A) = 50
+
+The classical probability of drawing an even numbered card is 50%
+
+
+Task 3. In a playlist of 8 songs on Spotify, 3 are by Arijit Singh. If you shuffle and play one random song, what is the probability that it is NOT by 
+Arijit Singh? Show your working.
+
+Total songs = 8
+Songs by Arijit Singh = 3
+
+Songs by other artists:
+8 - 3 = 5
+
+Favourable outcomes = 5
+Total outcomes = 8
+
+P(A) = Favourable outcomes / Total outcomes
+P(A) = 5 / 8 x 100
+P(A) = 62.5
+
+The probability of randomly selecting a song that is not by Arijit Singh is 62.5%.
+
+
+Task 4. A Zomato user places an order. The probability they order Pizza is 0.3, and the probability they order Burger is 0.4. If the probability they 
+order both is 0.1, use the addition rule to find the probability the user orders Pizza or Burger.
+<br><br><em><strong>Hint:</strong> P(A or B) = P(A) + P(B) - P(A and B)</em>
+
+Probability of ordering Pizza = 0.3
+Probability of ordering Burger = 0.4
+Probability of ordering both Pizza and Burger = 0.1
+
+P(A union B) = 0.3 + 0.4 + 0.1
+P(A union B) = 0.6 x 100
+P(A union B) = 60
+
+The probability that a Zomato user orders Pizza or Burger is 60%.
+
+
+Task 5. A Flipkart user is browsing electronics. The probability they add a phone to cart is 0.2. If you know they are interested in mobiles, the 
+probability rises to 0.5. Briefly explain in your own words what this conditional probability means, using this scenario.
+
+Conditional probability means that the probability of an event changes when we have additional information.
+
+In this Flipkart scenario, the general probability of a user adding a phone to their cart is 20%. However, if we know that the user is specifically 
+interested in mobiles, the probability increases to 50%. This means that knowing the user's interest in mobiles makes them more likely to add a 
+phone to their cart.
+
+Formula:
+P(A|B) = P(A intersection B) / P(B)
+
+
+
+
+
+
+
+
